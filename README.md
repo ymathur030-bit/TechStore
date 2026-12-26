@@ -1,16 +1,64 @@
-# React + Vite
+# TechStore – E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive electronics e-commerce website built using React and Bootstrap 5. This project demonstrates frontend development skills through product browsing, cart management, authentication UI, and a checkout flow.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit TechStore](https://techstore-yash.netlify.app)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Responsive homepage and navigation
+- Product listing using DummyJSON API
+- Product search and category filtering
+- Price sorting
+- Product details page
+- Add to Cart and quantity management
+- Cart data persistence using LocalStorage
+- Signup, Login and Logout demo
+- Checkout and order confirmation demo
+- About and Contact pages
+- Custom 404 page
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript
+- Bootstrap 5
+- React Router DOM
+- Context API
+- Vite
+- DummyJSON API
+- LocalStorage
+
+## 🚀 Run Locally
+
+1. Clone the repository:
+
+   `git clone https://github.com/ymathur030-bit/TechStore.git`
+
+2. Open the project folder:
+
+   `cd TechStore`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Create a production build:
+
+   `npm run build`
+
+## ⚠️ Project Note
+
+This is a frontend demonstration project. Authentication and checkout are demo implementations and do not process real payments or store orders on a backend.
+
+## 👨‍💻 Author
+
+Yash
+
+GitHub: [ymathur030-bit](https://github.com/ymathur030-bit)
